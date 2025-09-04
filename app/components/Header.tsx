@@ -1,13 +1,16 @@
 'use client';
 
-import { Identity } from '@coinbase/onchainkit/identity';
+import { Identity, Avatar, Name, Address } from '@coinbase/onchainkit/identity';
 import { ConnectWallet } from '@coinbase/onchainkit/wallet';
+import { useAccount } from 'wagmi';
 
 interface HeaderProps {
   onMenuClick: () => void;
 }
 
 export function Header({ onMenuClick }: HeaderProps) {
+  const { address } = useAccount();
+  
   return (
     <header className="fixed top-0 left-0 right-0 z-50 glass-effect border-b border-white/10">
       <div className="container max-w-6xl mx-auto px-4 py-3">
@@ -39,9 +42,15 @@ export function Header({ onMenuClick }: HeaderProps) {
 
           <div className="flex items-center gap-3">
             <ConnectWallet />
-            <div className="hidden md:block">
-              <Identity />
-            </div>
+            {address && (
+              <div className="hidden md:block">
+                <Identity address={address}>
+                  <Avatar />
+                  <Name />
+                  <Address />
+                </Identity>
+              </div>
+            )}
           </div>
         </div>
       </div>
