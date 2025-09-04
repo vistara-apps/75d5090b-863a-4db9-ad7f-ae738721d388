@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "HealthNavi",
+    "subtitle": "Built with Zara",
+    "description": "HealthNavi is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://75d5090b863a4db9ad7fae738721d388-duk3-na8tt10zt-vistara.vercel.app",
+    "splashImageUrl": "https://75d5090b863a4db9ad7fae738721d388-duk3-na8tt10zt-vistara.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://75d5090b863a4db9ad7fae738721d388-duk3-na8tt10zt-vistara.vercel.app/image.png",
+    "tagline": "HealthNavi",
+    "screenshotUrls": [
+      "https://75d5090b863a4db9ad7fae738721d388-duk3-na8tt10zt-vistara.vercel.app/screenshot.png",
+      "https://75d5090b863a4db9ad7fae738721d388-duk3-na8tt10zt-vistara.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://75d5090b863a4db9ad7fae738721d388-duk3-na8tt10zt-vistara.vercel.app/api/webhook"
+  }
+}
